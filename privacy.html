@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kolbo</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 24px;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 4px; }
+    h2 { font-size: 1.15rem; margin-top: 36px; }
+    p, li { font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    a { color: #0D9488; }
+    .meta { color: #666; font-size: 0.88rem; margin-bottom: 36px; }
+    hr { border: none; border-top: 1px solid #e5e7eb; margin: 40px 0; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">
+  App: <strong>Kolbo</strong><br />
+  Effective date: 26 May 2026<br />
+  Contact: <a href="mailto:admin@getkolbo.com">admin@getkolbo.com</a>
+</p>
+
+<p>
+  Kolbo is an AI-assisted family organisation app. This policy explains what data we
+  collect, how we use it, and your rights over it. We keep this short and plain — no
+  legal boilerplate.
+</p>
+
+<h2>1. What we collect</h2>
+<ul>
+  <li>
+    <strong>Account information:</strong> your email address, used to create and
+    authenticate your account. We store a hashed password; we never see or store
+    your password in plain text.
+  </li>
+  <li>
+    <strong>Note content:</strong> the text you type or speak into the app. This is
+    the core data Kolbo stores and organises on your behalf.
+  </li>
+  <li>
+    <strong>Family member names and relationships:</strong> names and relationship
+    labels you confirm when the app infers a person from your notes (e.g. "Dad",
+    "Aarav"). No other personal data about family members is required.
+  </li>
+  <li>
+    <strong>Push notification token:</strong> a device token collected when you grant
+    notification permission, used to send Heartbeat reminders. If you deny permission,
+    no token is collected.
+  </li>
+</ul>
+
+<p>
+  We do <strong>not</strong> collect: location data, contacts, photos (captured images
+  are processed on-device for text extraction and not stored), financial information,
+  or any data from children. Kolbo is not directed at users under 13.
+</p>
+
+<h2>2. How we use your data</h2>
+<ul>
+  <li>
+    <strong>Account data (email):</strong> authentication only. Not used for marketing.
+  </li>
+  <li>
+    <strong>Note content:</strong> stored on our servers to sync your notes across
+    sessions and to power the Heartbeat proactive reminder engine. Note text is also
+    sent to a third-party AI provider (see Section 3) for classification.
+  </li>
+  <li>
+    <strong>Push token:</strong> used solely to deliver Heartbeat notifications you
+    have opted into.
+  </li>
+</ul>
+
+<h2>3. Third-party services we share data with</h2>
+
+<p>We share data with two third-party services:</p>
+
+<ul>
+  <li>
+    <strong>Anthropic (Claude AI):</strong> when you capture a note, its text is sent
+    to Anthropic's API to classify the note type (grocery, to-do, appointment, etc.)
+    and extract structured details. Anthropic does not use API inputs to train its
+    models. Data is retained by Anthropic for up to 30 days for safety monitoring
+    under their
+    <a href="https://www.anthropic.com/privacy" target="_blank">privacy policy</a>.
+    We do not send family member names or account information to Anthropic — only the
+    raw note text.
+  </li>
+  <li>
+    <strong>Expo / Firebase Cloud Messaging (FCM):</strong> your push notification
+    token is passed through Expo's push service and Google's FCM infrastructure to
+    deliver Heartbeat reminders to your device. No note content is included in push
+    payloads — only notification titles and summaries that you would already see
+    in-app.
+  </li>
+</ul>
+
+<p>We do not sell your data. We do not share data with advertisers.</p>
+
+<h2>4. Data storage and security</h2>
+<ul>
+  <li>All data is transmitted over HTTPS. HTTP connections are blocked in the app.</li>
+  <li>
+    Sensitive fields (family member attributes, authentication tokens) are encrypted
+    at rest on your device using Android's secure storage.
+  </li>
+  <li>
+    Note content is stored in our backend database. Database access is restricted to
+    application services only.
+  </li>
+</ul>
+
+<h2>5. Your rights</h2>
+<ul>
+  <li>
+    <strong>Access:</strong> all your notes and family profiles are visible to you
+    within the app at all times.
+  </li>
+  <li>
+    <strong>Deletion:</strong> you can delete your account and all associated data
+    at any time from within the app (Settings → Delete account). This permanently
+    removes your account, all notes, and all family profiles from our servers.
+    Local device data is also cleared.
+  </li>
+  <li>
+    <strong>Portability:</strong> data export is not yet available in MVP. If you
+    need an export before deleting your account, contact us at
+    <a href="mailto:admin@getkolbo.com">admin@getkolbo.com</a>.
+  </li>
+</ul>
+
+<h2>6. Data retention</h2>
+<p>
+  Your data is retained for as long as your account is active. On account deletion,
+  all data is permanently removed from our servers within 24 hours. Backups are
+  purged within 30 days.
+</p>
+
+<h2>7. Children's privacy</h2>
+<p>
+  Kolbo is not directed at children under the age of 13. We do not knowingly collect
+  data from children. If you believe a child has provided us with personal data,
+  contact us at <a href="mailto:admin@getkolbo.com">admin@getkolbo.com</a> and we
+  will delete it promptly.
+</p>
+
+<h2>8. Changes to this policy</h2>
+<p>
+  If we make material changes to this policy, we will update the effective date at
+  the top of this page. Continued use of the app after a policy update constitutes
+  acceptance of the revised policy.
+</p>
+
+<hr />
+
+<p style="font-size:0.88rem; color:#666;">
+  Questions? Email us at
+  <a href="mailto:admin@getkolbo.com">admin@getkolbo.com</a>.
+</p>
+
+</body>
+</html>
